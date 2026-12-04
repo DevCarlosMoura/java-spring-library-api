@@ -18,7 +18,7 @@ import io.github.DevCarlosMoura.pessoal.model.Livro;
 import io.github.DevCarlosMoura.pessoal.repository.LivroRepository;
 
 @RestController
-@RequestMapping("/autores")
+@RequestMapping("/livros")
 public class LivroController {
 
     @Autowired
